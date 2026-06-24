@@ -1,0 +1,238 @@
+body {
+    background-color: black;
+    color: white;
+    /* margin-left: 45rem; */
+    cursor: crosshair;
+}
+
+.back {
+    background-color: #313338;
+    margin: auto;
+    width: 30rem;
+    height: 7rem;
+    margin-top: 5rem;
+    margin-left: 43rem;
+    /* pour dev le discord profils
+    margin-top: 20%;
+    margin-left: 1rem; */
+
+    border-radius: 16px;
+}
+
+#image {
+    width: 4rem;
+    border-radius: 0%;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    /* border: 2px solid rgba(255, 255, 255, 0.438); */
+    margin-top: 6px;
+    margin-left: 1rem;
+}
+
+#code {
+    width: 3.5rem;
+    background-color: rgba(0, 0, 0, 0.616);
+    padding: 0.3rem 8px 0.3rem 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    position: relative;
+    top: -6.5rem;
+    left: 6.5rem;
+}
+
+#text {
+    margin: auto;
+    font-size: 20px;
+    margin-left: 7px;
+    font-style: italic;
+}
+
+
+#badge {
+    margin: auto;
+    margin-left: -0.9rem;
+    margin-bottom: -0.2rem;
+}
+
+#nitro {
+    position: absolute;
+    margin-top: -9.1rem;
+    margin-left: 12.1rem;
+}
+
+#ake {
+    margin: auto;
+    margin-top: -7.2rem;
+    margin-left: 7.4rem;
+    font-style: italic;
+}
+
+#status {
+    margin-top: auto;
+    margin-left: 7rem;
+    margin-top: 5px;
+}
+
+#fast {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+#fastbtn {
+    background-color: #313338;
+    color: white;
+    font-size: 1.6rem;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 999px;
+    transition: all 0.25s ease;
+    cursor: crosshair;
+    margin-top: 1rem;
+}
+
+#fastbtn:hover {
+    background-color: burlywood;
+    color: white;
+    transform: translateY(-5px);
+}
+
+#fastbtn:active {
+    transform: translateY(0px);
+}
+
+#xqqq {
+    display: flex;
+    margin-top: 5rem;
+    margin-left: 30.3rem;
+    color: whitesmoke;
+    width: 10rem;
+    border-radius: 16px;
+    font-size: 3.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+#xqh {
+    font-size: 15px;
+    opacity: 50%;
+    display: flex;
+    margin-top: -30px;
+    margin-left: 28rem;
+}
+
+#wwf {
+    width: 10rem;
+    margin: auto;
+    margin-top: -4rem;
+    margin-left: -1.6rem;
+    border-radius: 999px;
+}
+
+#backs:hover {
+    background-color: rgb(13, 2, 107);
+    transform: translateY(2px);
+}
+
+#wht {
+    margin-top: -0rem;
+    margin-left: -1rem;
+    width: 9rem;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#backs {
+    background-color: gray;
+    width: 7rem;
+    height: 5rem;
+    /* margin-left: 30rem; */
+    margin-top: 5rem;
+    border-radius: 16px;
+    transition: all 0.25s ease;
+    position: relative;
+    left: 30rem;
+    padding: 100px;
+    cursor: crosshair;
+}
+
+#dscd {
+    display: flex;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+}
+
+
+/* 
+SECOND - section
+*/
+
+#wwfs {
+    width: 10rem;
+    margin: auto;
+    margin-top: -6rem;
+    margin-left: -1.6rem;
+    border-radius: 999px;
+}
+
+#backss:hover {
+    background-color: rgb(84, 97, 41);
+    transform: translateY(2px);
+}
+
+#backss:active {
+    background-color: rgba(0, 162, 255, 0.445);
+    transform: translateX(-2px);
+}
+
+
+#whts {
+    margin-top: -3rem;
+    margin-left: -1rem;
+    width: 9rem;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#backss {
+    background-color: gray;
+    width: 7rem;
+    height: 5rem;
+    margin-left: 53rem;
+    margin-top: -17.5rem;
+    border-radius: 16px;
+    transition: all 0.25s ease;
+    padding: 100px;
+    cursor: crosshair;
+}
+
+#dscds {
+    display: flex;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+}
+
+#cgu {
+    margin: auto;
+    margin-top: 5.5rem;
+    margin-left: 55rem;
+    background: none;
+    border: none;
+    color: rgb(255, 255, 255);
+    cursor: crosshair;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+#cgu:hover {
+    transform: translate3d(5px, 2px, 0);
+    text-shadow: 6px 5px 4px gray;
+}

@@ -1,0 +1,26 @@
+* {
+    background-color: black;
+    color: white;
+    lighting-color: white;
+}
+
+#tt {
+    margin: auto;
+    margin-top: -15rem;
+    margin-left: 52rem;
+    z-index: 1;
+}
+
+#luffy {
+    width: 25rem;
+    opacity: 10%;
+    margin: auto;
+    margin-top: 15rem;
+    margin-left: 50rem;
+    z-index: -1;
+}
+
+#page {
+    transition: opacity 3s;
+}
+
